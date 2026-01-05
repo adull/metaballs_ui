@@ -1,5 +1,5 @@
 import React, {useState, useEffect } from 'react'
-import Paper from './Paper'
+import MetaballUi from './MetaballUi'
 
 const Body = () => {
     const [height, setHeight] = useState(300)
@@ -12,7 +12,7 @@ const Body = () => {
     return (
         <div className="container mx-auto pb-6" style={{ height }}>
             <div className="border b-1 border-x-0 md:border-x-1 border-black h-[100%] w-full">
-                <Paper /> 
+                <MetaballUi /> 
             </div>
         </div>
     );
